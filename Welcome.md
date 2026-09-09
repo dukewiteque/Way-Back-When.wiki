@@ -8,4 +8,4 @@
 <h1>Food, Potions & ingredients </h1>
 
 <img width="800" height="468" alt="NEW CROPS2" src="https://github.com/user-attachments/assets/eb879dcb-9b3e-4215-a212-d7ff5bf9d616" />
-<p>Corn can be found in plains village chests,<br>traded for with farmer villagers or <br>obtained by throwing wheat seeds onto a stonecutter</p>
+<p>Corn can be found in plains village chests, traded for with farmer villagers or obtained by throwing wheat seeds onto a stonecutter</p>
