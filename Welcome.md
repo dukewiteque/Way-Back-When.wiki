@@ -3,5 +3,7 @@
 <p align="center">Welcome to the Way Back When wiki!</p>
 <p align="center">Here you can find specific crafting recipes, a brief introduction to the modpack and some light overviews of it's content.</p>
 
-<h1 align="center" >Food, Potions & ingredients </h1>
+***
+
+<h1>Food, Potions & ingredients </h1>
 
