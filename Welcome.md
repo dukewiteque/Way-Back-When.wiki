@@ -7,4 +7,5 @@
 
 <h1>Food, Potions & ingredients </h1>
 
-<img width="1115" height="916" alt="NEW CROPS2" src="https://github.com/user-attachments/assets/4eaca904-2ca4-4781-8453-7b8784d085fa" />
+
+<img width="1115" height="600" alt="NEW CROPS2" src="https://github.com/user-attachments/assets/00cc021c-4664-415b-9f97-baf87204bf4a" />
