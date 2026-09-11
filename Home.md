@@ -3,4 +3,4 @@
 <p align="center">Welcome to the Way Back When wiki!</p>
 <p align="center">Here you can find specific crafting recipes, a brief introduction to the modpack and some light overviews of it's content.</p>
 
-<img width="2560" height="700" alt="2026-09-11_17 10 08" src="https://github.com/user-attachments/assets/ddc2d973-f049-452f-acbd-9636344f346c" />
+<img width="2960" height="700" alt="2026-09-11_17 10 08" src="https://github.com/user-attachments/assets/ddc2d973-f049-452f-acbd-9636344f346c" />
