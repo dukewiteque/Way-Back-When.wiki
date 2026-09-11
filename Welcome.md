@@ -11,7 +11,7 @@
 <p><img width="100" height="58" alt="CORN3" src="https://github.com/user-attachments/assets/4ce03949-4787-459f-a04e-efaeceaa0de5" />
 <br>Corn can be found in plains village chests, traded for with farmer villagers or obtained by throwing wheat seeds onto a stonecutter. It doesn't craft into any other food items.</p>
 
-<p> <img width="100" height="22" alt="STRAW3" src="https://github.com/user-attachments/assets/1de65c4b-5e13-4f84-999f-4a267d2fdfb1" />
+<p> <img width="135" height="20" alt="STRAW3" src="https://github.com/user-attachments/assets/1de65c4b-5e13-4f84-999f-4a267d2fdfb1" />
 <br>Strawberries can be traded for with farmers or found in dungeon loot chests. With the strawberry you can make:</p>
 <br> Strawberry Jelly
 <br> <img width="602" height="282" alt="STRAWjelly" src="https://github.com/user-attachments/assets/a9f8952a-b34e-43ad-8600-d2f789acc10e" />
