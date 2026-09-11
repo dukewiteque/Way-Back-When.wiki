@@ -104,6 +104,10 @@
 <br> <b> Cactus Juice </b> is a special drink you can make from cactus flowers that grow on top of these prickly plants! </p>
 <img width="300" height="140" alt="CACTUS JUICE" src="https://github.com/user-attachments/assets/bbf64257-473f-4afb-b75c-3e7eb4554b5c" />
 
+<p> 
+<br><img width="250" height="22" alt="NiceBAlls" src="https://github.com/user-attachments/assets/66efb52e-ff37-43f3-992c-cd3c373a47f7" />
+<br> <b> Bloom Berries </b> grow in the Otherside dimension... creepy. They can be planted on most ceilings and aren't affected by seasons. </p>
+
 ***
 
 <p><img width="260" height="24" alt="GOFDs" src="https://github.com/user-attachments/assets/386fcdde-ec15-4754-8f0c-cdb928740eed" />
@@ -122,7 +126,7 @@
 ***
 
 <p><img width="230" height="32" alt="BOLDEGG" src="https://github.com/user-attachments/assets/bf21d74d-c803-4b3d-aaea-e6caacfd146e" />
-<br> Eggs can now be boiled and they turn into (fried) boiled eggs. They can also be mashed with bread for extra regen points!
+<br> Eggs can be boiled and they turn into (fried) boiled eggs. They can also be mashed with bread for extra regen points!
 </p>
 <p> <br> Boiled Egg
 <br> <img width="320" height="200" alt="EGG OBTAINAGE" src="https://github.com/user-attachments/assets/cc274a10-2fb6-4df7-867b-dfca7efb75d5" /> </p>
