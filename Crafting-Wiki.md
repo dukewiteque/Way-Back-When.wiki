@@ -63,6 +63,8 @@
 <br><img width="300" height="140" alt="CANDY2" src="https://github.com/user-attachments/assets/6ac142c1-83fb-4fe1-9a59-d4e609e514d5" />
 </p>
 
+***
+
 
 <p> <br> <img width="150" height="30" alt="BERRIEs" src="https://github.com/user-attachments/assets/6d6d7081-867d-4994-a792-1b3e9d46dcca" />
 <br>Different berry bushes can be found all around the Overworld and collected. For most berries you need shears if you want to collect the bush block! <p>
