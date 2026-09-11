@@ -9,7 +9,7 @@
 <p align="center"> <img width="1500" height="180" alt="CROPS2" src="https://github.com/user-attachments/assets/0f2dffcf-51e6-477f-9ac5-927210dc1004" />
 </p>
 <p><img width="289" height="155" alt="CORN3" src="https://github.com/user-attachments/assets/4ce03949-4787-459f-a04e-efaeceaa0de5" />
-<br>Corn can be found in plains village chests, traded for with farmer villagers or obtained by throwing wheat seeds onto a stonecutter</p>
+<br>Corn can be found in plains village chests, traded for with farmer villagers or obtained by throwing wheat seeds onto a stonecutter. It doesn't craft into any other food items</p>
 
 <p> <img width="575" height="78" alt="STRAW3" src="https://github.com/user-attachments/assets/1de65c4b-5e13-4f84-999f-4a267d2fdfb1" />
 <br>Strawberries can be traded for with farmers or found in dungeon loot chests</p>
