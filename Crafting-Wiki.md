@@ -58,7 +58,23 @@
 <br><img width="300" height="140" alt="CHESTICK" src="https://github.com/user-attachments/assets/6bc6c7df-2f6d-44dd-a57d-60172ef6366b" />
 
 <p> <br> <img width="150" height="29" alt="CANDYs" src="https://github.com/user-attachments/assets/e40109f1-b981-46f8-a593-fd693cb1d58b" />
-<br>Candy is a silly festive sweet you can quickly eat for no benefit at all. These are two candy colors pink and light blue. </p>
+<br>Candy is a silly festive sweet you can quickly eat for no benefit at all. There are two candy colors pink and light blue. </p>
 <p> <br> Candy crafting 
 <br><img width="300" height="140" alt="CANDY2" src="https://github.com/user-attachments/assets/6ac142c1-83fb-4fe1-9a59-d4e609e514d5" />
 </p>
+
+
+<p> <br> <img width="150" height="30" alt="BERRIEs" src="https://github.com/user-attachments/assets/6d6d7081-867d-4994-a792-1b3e9d46dcca" />
+<br>Different berry bushes can be found all around the Overworld and collected. For most berries you need shears if you want to collect the bush block! <p>
+<p> <br> All berry colors
+<br><img width="630" height="90" alt="ALL BERS" src="https://github.com/user-attachments/assets/42db9c91-4d31-46a3-bd1a-d91d9946e9b5" /> </p>
+<p> <br> Berries are now part of recipes for cakes, pies & can be made into juices!
+</p>
+<br> Juicer
+<br><img width="300" height="140" alt="JUICER" src="https://github.com/user-attachments/assets/61a33fb5-860e-4508-9826-8570d6c78925" />
+<br> Berry Juice
+<br> <img width="300" height="140" alt="BERRY JUICE" src="https://github.com/user-attachments/assets/80c0cfaa-d534-4232-901e-4efd86cdcc76" />
+<br> Cakes
+<br> <img width="300" height="140" alt="DAT CAKE" src="https://github.com/user-attachments/assets/8177fdbd-eef2-4220-b264-09e17267c0bb" />
+<br> Pies
+<br> <img width="300" height="140" alt="BERPIPE" src="https://github.com/user-attachments/assets/7d7cd543-1c6a-4118-b771-004440eb8e80" />
