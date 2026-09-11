@@ -20,6 +20,5 @@
 <br> Strawberry Pie
 <br> <img width="300" height="140" alt="STRAWpie" src="https://github.com/user-attachments/assets/8b685d06-ab73-4b2f-9ee8-dee0391483d3" />
 
-<p></p>
-<p> <img width="130" height="38" alt="MANGOs" src="https://github.com/user-attachments/assets/7824e57a-82b5-4aee-9bde-092d19c5d5f1" />
+<p> <br> <img width="130" height="38" alt="MANGOs" src="https://github.com/user-attachments/assets/7824e57a-82b5-4aee-9bde-092d19c5d5f1" />
 <br>Mangoes can drop from mango tree leaves that generate in jungles or traded for with villagers! They can be crafted into golden & enchanted golden variants</p>
