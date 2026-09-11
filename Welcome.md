@@ -48,12 +48,18 @@
 <p> <br> <b> [Coffe Brewing] </b>
 <br> Step 1 - Setup a filled cauldron with a campfire underneath
 <br><img width="300" height="180" alt="COFF2" src="https://github.com/user-attachments/assets/daeed034-6604-4f0d-b14a-c9efd93cd8f1" />
-<br> Step 2 - Put ground coffe into cauldron
+<br> Step 2 - Put ground coffe into the cauldron
 <br><img width="300" height="180" alt="COFF3" src="https://github.com/user-attachments/assets/cdd088fc-6bf2-40cb-b230-f260b94d8a78" />
-<br>Step 3 - Wait and use an empty bottle to fill up!
+<br> Step 3 - Wait and use an empty bottle to fill up!
 <br><img width="300" height="180" alt="COFF1" src="https://github.com/user-attachments/assets/297d4000-2042-4780-b76f-8a7989314325" />
 </p>
 
 <br> Tiramisu
 <br><img width="300" height="140" alt="TIRAMS" src="https://github.com/user-attachments/assets/665cf3af-518d-4380-a3dd-d437f04acba3" />
 
+<p> <br> <img width="140" height="25" alt="CHEESEs" src="https://github.com/user-attachments/assets/4515dc4b-e8c2-43c7-8f53-cb553fb5566b" />
+<br>Cheese can be made by boiling milk in a furance. It's craftable into two other food items: </p>
+<br> Bread & Cheese
+<br> <img width="300" height="140" alt="BRED CHES" src="https://github.com/user-attachments/assets/50d4a669-7a54-47fb-8136-1d575c0e6086" />
+<br> Cheese On Stick
+<br><img width="300" height="140" alt="CHESTICK" src="https://github.com/user-attachments/assets/6bc6c7df-2f6d-44dd-a57d-60172ef6366b" />
