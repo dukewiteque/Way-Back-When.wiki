@@ -33,7 +33,7 @@
 
 ***
 
-<p> <br> <img width="120" height="41" alt="Pears" src="https://github.com/user-attachments/assets/ca8e086a-80d2-41a4-b8f4-bf5ab1f931e6" />
+<p> <br> <img width="100" height="33" alt="Pears" src="https://github.com/user-attachments/assets/ca8e086a-80d2-41a4-b8f4-bf5ab1f931e6" />
 <br>Pears grow on Callery trees. These special trees can only be obtained through the sniffer! They can be used to craft these two:</p>
 <br> Pear Tart
 <br> <img width="300" height="142" alt="PEARTAT" src="https://github.com/user-attachments/assets/f0d55b79-1dfa-4107-b646-fbfaa3f42246" />
