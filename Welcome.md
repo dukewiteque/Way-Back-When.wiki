@@ -8,10 +8,10 @@
 <h1>Food, Potions & ingredients </h1>
 <p align="center"><img width="1500" height="180" alt="NEW FOOD" src="https://github.com/user-attachments/assets/2a48044b-99b5-4bf0-be54-2da43a3027d4" />
 </p>
-<p><img width="100" height="57" alt="CORN3" src="https://github.com/user-attachments/assets/4ce03949-4787-459f-a04e-efaeceaa0de5" />
+<p><img width="105" height="57" alt="CORN3" src="https://github.com/user-attachments/assets/4ce03949-4787-459f-a04e-efaeceaa0de5" />
 <br>Corn can be found in plains village chests, traded for with farmer villagers or obtained by throwing wheat seeds onto a stonecutter. It doesn't craft into any other food items.</p>
 
-<p> <img width="180" height="26" alt="STRAW3" src="https://github.com/user-attachments/assets/1de65c4b-5e13-4f84-999f-4a267d2fdfb1" />
+<p> <img width="182" height="26" alt="STRAW3" src="https://github.com/user-attachments/assets/1de65c4b-5e13-4f84-999f-4a267d2fdfb1" />
 <br>Strawberries can be traded for with farmers or found in dungeon loot chests. With the strawberry you can make:</p>
 <br> Strawberry Jelly
 <br> <img width="300" height="140" alt="STRAWjelly" src="https://github.com/user-attachments/assets/a9f8952a-b34e-43ad-8600-d2f789acc10e" />
