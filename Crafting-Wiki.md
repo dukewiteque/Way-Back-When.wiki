@@ -51,11 +51,11 @@
 <br><img width="300" height="140" alt="GROUND COFF" src="https://github.com/user-attachments/assets/1e2051d7-5fdd-4849-b317-4c2c3e8579d0" />
 <p> <br> <b> [Coffe Brewing] </b>
 <br> Step 1 - Setup a filled cauldron with a campfire underneath
-<br><img width="500" height="270" alt="COFF2" src="https://github.com/user-attachments/assets/daeed034-6604-4f0d-b14a-c9efd93cd8f1" />
+<br><img width="500" height="282" alt="COFF2" src="https://github.com/user-attachments/assets/daeed034-6604-4f0d-b14a-c9efd93cd8f1" />
 <br> Step 2 - Put ground coffe into the cauldron
-<br><img width="500" height="270" alt="COFF3" src="https://github.com/user-attachments/assets/cdd088fc-6bf2-40cb-b230-f260b94d8a78" />
+<br><img width="500" height="282" alt="COFF3" src="https://github.com/user-attachments/assets/cdd088fc-6bf2-40cb-b230-f260b94d8a78" />
 <br> Step 3 - Wait and use an empty bottle to fill up!
-<br><img width="500" height="270" alt="COFF1" src="https://github.com/user-attachments/assets/297d4000-2042-4780-b76f-8a7989314325" />
+<br><img width="500" height="282" alt="COFF1" src="https://github.com/user-attachments/assets/297d4000-2042-4780-b76f-8a7989314325" />
 </p>
 
 <br> Tiramisu
@@ -95,3 +95,7 @@
 <br> <img width="300" height="140" alt="DAT CAKE" src="https://github.com/user-attachments/assets/8177fdbd-eef2-4220-b264-09e17267c0bb" />
 <br> Pies
 <br> <img width="300" height="140" alt="BERPIPE" src="https://github.com/user-attachments/assets/7d7cd543-1c6a-4118-b771-004440eb8e80" />
+
+<p> Cactus Juice is a special drink you can make from cactus flowers that grow on top of these prickly plants!
+<br> <img width="591" height="283" alt="CACTUS JUICE" src="https://github.com/user-attachments/assets/985b5ad5-fb8f-4784-8a1e-1a265c0bd869" />
+</p>
