@@ -102,12 +102,13 @@
 
 ***
 
-<p> <br> <b> Golden Food Variants </b> are now much more prominent. Here are all the golden foods: </p>
+<p> <br> <b> Golden Food Variants </b> are now much more prominent. Here are all the golden foods:
 <br><img width="400" height="235" alt="All New Golden Foods" src="https://github.com/user-attachments/assets/cb7b0fbb-5c01-4f83-8086-82ffaebf3a94" />
-<p> Crafting Recipes: </p>
-<br> Normal golden foods
+</p>
+<p> <br> Normal golden foods
 <br><img width="300" height="140" alt="Golden Foods1" src="https://github.com/user-attachments/assets/cb3c0706-a9c1-4888-be54-e6dbae9ffb1e" />
 <br> Golden enchantment book
 <br> <img width="300" height="140" alt="EMNCHANT GOLD" src="https://github.com/user-attachments/assets/3e8cd7a1-8a34-4bed-9d41-914aa81ff29a" />
 <br> Enchanted golden items (using an anvil)
-<img width="350" height="90" alt="Golden Foods2" src="https://github.com/user-attachments/assets/41851e51-d9f0-41f8-82a3-5abffbee9980" />
+<br><img width="350" height="90" alt="Golden Foods2" src="https://github.com/user-attachments/assets/41851e51-d9f0-41f8-82a3-5abffbee9980" />
+</p>
