@@ -70,7 +70,7 @@
 <br> Cheese On Stick
 <br><img width="300" height="140" alt="CHESTICK" src="https://github.com/user-attachments/assets/6bc6c7df-2f6d-44dd-a57d-60172ef6366b" />
 <br> Melted Cheese
-<br><img width="800" height="1100" alt="CHESGARBIEL" src="https://github.com/user-attachments/assets/b6d00be9-b649-4cd9-a4ea-fa89cb753b29" />
+<br><img width="800" height="470" alt="CHESGARBIEL" src="https://github.com/user-attachments/assets/b6d00be9-b649-4cd9-a4ea-fa89cb753b29" />
 
 ***
 
@@ -128,3 +128,31 @@
 <br> <img width="320" height="200" alt="EGG OBTAINAGE" src="https://github.com/user-attachments/assets/cc274a10-2fb6-4df7-867b-dfca7efb75d5" /> </p>
 <p> <br> Bread with Egg
 <br> <img width="300" height="140" alt="EGBREd" src="https://github.com/user-attachments/assets/39674df1-07b1-464a-9280-9ec96dd31c76" /> </p>
+
+***
+
+<p><img width="180" height="31" alt="SEFDs" src="https://github.com/user-attachments/assets/f7932b29-24e0-458c-97d1-c28ce9458356" />
+<br> A lot of new fish are waiting for you to be caught!
+</p>
+<p> <br> Arctic Char, Angler Fish, Bass, Catfish, Clam, Flounder. Goldfish, Herring, Koi, Piranha, Rainbowfish, Shrimp, Starfish, Tuna
+<br><img width="814" height="272" alt="EDIBLE FYSH" src="https://github.com/user-attachments/assets/8401df09-a97c-4261-8e60-edfd95e2d59b" />
+<br> <b> Cookable fish list: </b> </p>
+<p><br> Arctic Char
+<br> <img width="100" height="100" alt="CHAR" src="https://github.com/user-attachments/assets/9fb2ae62-a8a7-4b7a-b5cb-ce2a51f080a1" />
+<br>Bass
+<br><img width="100" height="100" alt="BASS" src="https://github.com/user-attachments/assets/91e29a99-585e-4d11-85da-448f6d004ef5" />
+<br>Catfish
+<br> <img width="100" height="100" alt="CATFSH" src="https://github.com/user-attachments/assets/4e6f8794-701e-45f6-b960-b0400740785b" />
+<br>Flounder
+<br><img width="100" height="100" alt="FLONDER" src="https://github.com/user-attachments/assets/fae6f5c2-9297-4e8c-9245-7df01376ed4f" />
+<br>Goldifsh
+<br> <img width="100" height="100" alt="STARSFH" src="https://github.com/user-attachments/assets/0c6870fd-542a-4312-9666-ebcdfaabea73" />
+<br>Herring
+<br> <img width="100" height="100" alt="STOOPIDFSH" src="https://github.com/user-attachments/assets/d27eb07c-57d3-4d09-aae1-920c2060460a" />
+<br>Piranha
+<br> <img width="100" height="100" alt="PIRADA" src="https://github.com/user-attachments/assets/98057b6a-6ec6-4f99-9aad-e7cac4e8340a" />
+<br>Shrimp
+<br> <img width="100" height="100" alt="SHWAMP" src="https://github.com/user-attachments/assets/0be175c5-a9ef-4e6a-aa23-f52f3d2a7852" />
+<br> Tuna
+<br><img width="100" height="100" alt="DCKFSH" src="https://github.com/user-attachments/assets/62fc4d12-02ee-45b0-8dcf-6191b8f3643e" />
+</p>
