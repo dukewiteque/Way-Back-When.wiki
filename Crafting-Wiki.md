@@ -122,7 +122,7 @@
 <p><img width="230" height="32" alt="BOLDEGG" src="https://github.com/user-attachments/assets/bf21d74d-c803-4b3d-aaea-e6caacfd146e" />
 <br> Eggs can now be boiled and they turn into (fried) boiled eggs. They can also be mashed with bread for extra regen points!
 </p>
-<p> <br>
-<img width="320" height="200" alt="EGG OBTAINAGE" src="https://github.com/user-attachments/assets/cc274a10-2fb6-4df7-867b-dfca7efb75d5" /> </p>
-<p> <br>
-<img width="300" height="140" alt="EGBREd" src="https://github.com/user-attachments/assets/39674df1-07b1-464a-9280-9ec96dd31c76" /> </p>
+<p> <br> Boiled Egg
+<br> <img width="320" height="200" alt="EGG OBTAINAGE" src="https://github.com/user-attachments/assets/cc274a10-2fb6-4df7-867b-dfca7efb75d5" /> </p>
+<p> <br> Bread with Egg
+<br> <img width="300" height="140" alt="EGBREd" src="https://github.com/user-attachments/assets/39674df1-07b1-464a-9280-9ec96dd31c76" /> </p>
