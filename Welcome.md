@@ -33,10 +33,18 @@
 <p> <br> <img width="130" height="30" alt="COFFe" src="https://github.com/user-attachments/assets/991d0c6b-d965-42be-b2c2-cbdf2516e125" />
 <br>Coffe bushes can be found in jungle edges and collected for coffe berries from which you can make proper coffe. A new desert item added alongside is Tiramisu! </p>
 
-<br> Coffe Beans (after collecting from coffe bush)
-<br><img width="595" height="283" alt="COFF beans" src="https://github.com/user-attachments/assets/26d0d167-60c8-46fc-b62d-62c791c886cc" />
+<br> Coffe Beans (after collecting from coffe bush
+<br><img width="300" height="140" alt="COFF beans" src="https://github.com/user-attachments/assets/26d0d167-60c8-46fc-b62d-62c791c886cc" />
 <br> Ground Coffe
-<br><img width="595" height="285" alt="GROUND COFF" src="https://github.com/user-attachments/assets/1e2051d7-5fdd-4849-b317-4c2c3e8579d0" />
+<br><img width="300" height="140" alt="GROUND COFF" src="https://github.com/user-attachments/assets/1e2051d7-5fdd-4849-b317-4c2c3e8579d0" />
+<br> **Coffe Brewing:**
+<p> <br> Step 1 - Setup a filled cauldron with a campfire | Step 2 - Put ground coffe into cauldron | Step 3 - Wait and use an empty bottle to fill up!
+<br> underneath </p>
+<br> <img width="300" height="180" alt="COFF2" src="https://github.com/user-attachments/assets/daeed034-6604-4f0d-b14a-c9efd93cd8f1" />
+<img width="300" height="180" alt="COFF3" src="https://github.com/user-attachments/assets/cdd088fc-6bf2-40cb-b230-f260b94d8a78" />
+<img width="300" height="180" alt="COFF1" src="https://github.com/user-attachments/assets/297d4000-2042-4780-b76f-8a7989314325" />
+
+
 <br> Tiramisu
-<br><img width="599" height="280" alt="TIRAMS" src="https://github.com/user-attachments/assets/665cf3af-518d-4380-a3dd-d437f04acba3" />
-<br> https://github.com/user-attachments/assets/12c75461-036a-4f75-a453-4d9b742e7356
+<br><img width="300" height="140" alt="TIRAMS" src="https://github.com/user-attachments/assets/665cf3af-518d-4380-a3dd-d437f04acba3" />
+
