@@ -87,7 +87,7 @@
 <br><img width="630" height="90" alt="ALL BERS" src="https://github.com/user-attachments/assets/42db9c91-4d31-46a3-bd1a-d91d9946e9b5" /> </p>
 <p> <br> Berries are now part of recipes for cakes, pies & can be made into juices!
 </p>
-<br> Juicer
+<p> <br> Juicer
 <br><img width="300" height="140" alt="JUICER" src="https://github.com/user-attachments/assets/61a33fb5-860e-4508-9826-8570d6c78925" />
 <br> Berry Juice
 <br> <img width="300" height="140" alt="BERRY JUICE" src="https://github.com/user-attachments/assets/80c0cfaa-d534-4232-901e-4efd86cdcc76" />
@@ -95,7 +95,7 @@
 <br> <img width="300" height="140" alt="DAT CAKE" src="https://github.com/user-attachments/assets/8177fdbd-eef2-4220-b264-09e17267c0bb" />
 <br> Pies
 <br> <img width="300" height="140" alt="BERPIPE" src="https://github.com/user-attachments/assets/7d7cd543-1c6a-4118-b771-004440eb8e80" />
-
-<p> Cactus Juice is a special drink you can make from cactus flowers that grow on top of these prickly plants!
-<br> <img width="591" height="283" alt="CACTUS JUICE" src="https://github.com/user-attachments/assets/985b5ad5-fb8f-4784-8a1e-1a265c0bd869" />
 </p>
+
+<p> <br> <b> Cactus Juice </b> is a special drink you can make from cactus flowers that grow on top of these prickly plants! </p>
+<img width="300" height="140" alt="CACTUS JUICE" src="https://github.com/user-attachments/assets/985b5ad5-fb8f-4784-8a1e-1a265c0bd869" />
