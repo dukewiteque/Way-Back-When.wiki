@@ -23,5 +23,5 @@
 <p> <br> <img width="130" height="38" alt="MANGOs" src="https://github.com/user-attachments/assets/7824e57a-82b5-4aee-9bde-092d19c5d5f1" />
 <br>Mangoes can drop from mango tree leaves that generate in jungles or be traded for with farmer villagers! They can be crafted into golden & enchanted golden variants</p>
 
-<p> <br> <img width="150" height="50" alt="Pears" src="https://github.com/user-attachments/assets/ca8e086a-80d2-41a4-b8f4-bf5ab1f931e6" />
+<p> <br> <img width="120" height="44" alt="Pears" src="https://github.com/user-attachments/assets/ca8e086a-80d2-41a4-b8f4-bf5ab1f931e6" />
 <br>Pears grow on Callery trees. These special trees can only be obtained through the sniffer!</p>
