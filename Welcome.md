@@ -8,6 +8,14 @@
 <h1>Food, Potions & ingredients </h1>
 <p align="center"><img width="1500" height="188" alt="NEW FOOD" src="https://github.com/user-attachments/assets/2a48044b-99b5-4bf0-be54-2da43a3027d4" />
 </p>
+<p> <img width="118" height="25" alt="DOGHU" src="https://github.com/user-attachments/assets/0ae05d0b-67a3-4d69-9437-57f171ee68a0" />
+<br>Dough is a new item required for crafting bread and many sweet deserts! </p>
+<p> <br> Dough
+<br> <img width="300" height="150" alt="DOUGH" src="https://github.com/user-attachments/assets/3385c998-148e-4bf2-9ff8-dab4cbd2c773" />
+<br> Bread can be made either in a furnace or a smoker
+<br><img width="285" height="195" alt="BREAD" src="https://github.com/user-attachments/assets/d98b7c2c-5934-4302-b166-59377356c87b" />
+ </p>
+
 <p><img width="105" height="57" alt="CORN3" src="https://github.com/user-attachments/assets/4ce03949-4787-459f-a04e-efaeceaa0de5" />
 <br>Corn can be found in plains village chests, traded for with farmer villagers or obtained by throwing wheat seeds onto a stonecutter. It doesn't craft into any other food items.</p>
 
