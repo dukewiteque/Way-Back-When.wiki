@@ -15,7 +15,7 @@
 <br>Strawberries can be traded for with farmers or found in dungeon loot chests. With the strawberry you can make:</p>
 <br> Strawberry Jelly
 <br> <img width="300" height="140" alt="STRAWjelly" src="https://github.com/user-attachments/assets/a9f8952a-b34e-43ad-8600-d2f789acc10e" />
-<br> bread & Jam
+<br> Bread & Jam
 <br> <img width="300" height="140" alt="BREAjam" src="https://github.com/user-attachments/assets/8a23117e-a380-4a28-99ec-a953e402d698" />
 <br> Strawberry Pie
 <br> <img width="300" height="140" alt="STRAWpie" src="https://github.com/user-attachments/assets/8b685d06-ab73-4b2f-9ee8-dee0391483d3" />
@@ -24,4 +24,19 @@
 <br>Mangoes can drop from mango tree leaves that generate in jungles or be traded for with farmer villagers! They can be crafted into golden & enchanted golden variants</p>
 
 <p> <br> <img width="120" height="41" alt="Pears" src="https://github.com/user-attachments/assets/ca8e086a-80d2-41a4-b8f4-bf5ab1f931e6" />
-<br>Pears grow on Callery trees. These special trees can only be obtained through the sniffer!</p>
+<br>Pears grow on Callery trees. These special trees can only be obtained through the sniffer! They can be used to craft these two:</p>
+<br> Pear Tart
+<br> <img width="300" height="142" alt="PEARTAT" src="https://github.com/user-attachments/assets/f0d55b79-1dfa-4107-b646-fbfaa3f42246" />
+<br> Copper Lampear
+<br> <img width="300" height="140" alt="COPPER LAMTAT" src="https://github.com/user-attachments/assets/fe6cbf55-fdc2-42c7-835f-7ec0e86c7b96" />
+
+<p> <br> <img width="130" height="30" alt="COFFe" src="https://github.com/user-attachments/assets/991d0c6b-d965-42be-b2c2-cbdf2516e125" />
+<br>Coffe bushes can be found in jungle edges and collected for coffe berries from which you can make proper coffe. A new desert item added alongside is Tiramisu! </p>
+
+<br> Coffe Beans (after collecting from coffe bush)
+<br><img width="595" height="283" alt="COFF beans" src="https://github.com/user-attachments/assets/26d0d167-60c8-46fc-b62d-62c791c886cc" />
+<br> Ground Coffe
+<br><img width="595" height="285" alt="GROUND COFF" src="https://github.com/user-attachments/assets/1e2051d7-5fdd-4849-b317-4c2c3e8579d0" />
+<br> Tiramisu
+<br><img width="599" height="280" alt="TIRAMS" src="https://github.com/user-attachments/assets/665cf3af-518d-4380-a3dd-d437f04acba3" />
+<br> https://github.com/user-attachments/assets/12c75461-036a-4f75-a453-4d9b742e7356
