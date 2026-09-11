@@ -1,4 +1,4 @@
-<h1 align="center">Food, Potions & ingredients </h1>
+<h1 align="center">Food, Potions & Ingredients </h1>
 <p align="center"><img width="1500" height="188" alt="NEW FOOD" src="https://github.com/user-attachments/assets/2a48044b-99b5-4bf0-be54-2da43a3027d4" />
 </p>
 <p> <img width="118" height="25" alt="DOGHU" src="https://github.com/user-attachments/assets/0ae05d0b-67a3-4d69-9437-57f171ee68a0" /> 
