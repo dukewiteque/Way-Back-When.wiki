@@ -1,6 +1,7 @@
 <h1 align="center">Food, Potions & Ingredients </h1>
 <p align="center"><img width="1500" height="188" alt="NEW FOOD" src="https://github.com/user-attachments/assets/938055b5-4e65-42e7-8f58-704cdfff1edf" />
 </p>
+
 <p> <img width="118" height="25" alt="DOGHU" src="https://github.com/user-attachments/assets/0ae05d0b-67a3-4d69-9437-57f171ee68a0" /> 
 <br>Dough is a new item required for crafting bread and many sweet deserts! </p>
 <p> <br> Dough
@@ -9,8 +10,12 @@
 <br><img width="285" height="195" alt="BREAD" src="https://github.com/user-attachments/assets/d98b7c2c-5934-4302-b166-59377356c87b" />
 </p>
 
+***
+
 <p><img width="105" height="57" alt="CORN3" src="https://github.com/user-attachments/assets/4ce03949-4787-459f-a04e-efaeceaa0de5" />
 <br>Corn can be found in plains village chests, traded for with farmer villagers or obtained by throwing wheat seeds onto a stonecutter. It doesn't craft into any other food items.</p>
+
+***
 
 <p> <br><img width="182" height="24" alt="STRAW3" src="https://github.com/user-attachments/assets/1de65c4b-5e13-4f84-999f-4a267d2fdfb1" />
 <br>Strawberries can be traded for with farmers or found in dungeon loot chests. With the strawberry you can make:</p>
@@ -21,8 +26,12 @@
 <br> Strawberry Pie
 <br> <img width="300" height="140" alt="STRAWpie" src="https://github.com/user-attachments/assets/8b685d06-ab73-4b2f-9ee8-dee0391483d3" />
 
+***
+
 <p> <br> <img width="130" height="36" alt="MANGOs" src="https://github.com/user-attachments/assets/7824e57a-82b5-4aee-9bde-092d19c5d5f1" />
 <br>Mangoes can drop from mango tree leaves that generate in jungles or be traded for with farmer villagers! They can be crafted into golden & enchanted golden variants.</p>
+
+***
 
 <p> <br> <img width="120" height="41" alt="Pears" src="https://github.com/user-attachments/assets/ca8e086a-80d2-41a4-b8f4-bf5ab1f931e6" />
 <br>Pears grow on Callery trees. These special trees can only be obtained through the sniffer! They can be used to craft these two:</p>
@@ -30,6 +39,8 @@
 <br> <img width="300" height="142" alt="PEARTAT" src="https://github.com/user-attachments/assets/f0d55b79-1dfa-4107-b646-fbfaa3f42246" />
 <br> Copper Lampear
 <br> <img width="300" height="140" alt="COPPER LAMTAT" src="https://github.com/user-attachments/assets/fe6cbf55-fdc2-42c7-835f-7ec0e86c7b96" />
+
+***
 
 <p> <br> <img width="130" height="30" alt="COFFe" src="https://github.com/user-attachments/assets/991d0c6b-d965-42be-b2c2-cbdf2516e125" />
 <br>Coffe bushes can be found in jungle edges and collected for coffe berries from which you can make proper coffe. A new desert item added alongside is Tiramisu! </p>
@@ -50,12 +61,16 @@
 <br> Tiramisu
 <br><img width="300" height="140" alt="TIRAMS" src="https://github.com/user-attachments/assets/665cf3af-518d-4380-a3dd-d437f04acba3" />
 
+***
+
 <p> <br> <img width="140" height="25" alt="CHEESEs" src="https://github.com/user-attachments/assets/4515dc4b-e8c2-43c7-8f53-cb553fb5566b" />
 <br>Cheese can be made by boiling milk in a furance. It's craftable into two other food items: </p>
 <br> Bread & Cheese
 <br> <img width="300" height="140" alt="BRED CHES" src="https://github.com/user-attachments/assets/50d4a669-7a54-47fb-8136-1d575c0e6086" />
 <br> Cheese On Stick
 <br><img width="300" height="140" alt="CHESTICK" src="https://github.com/user-attachments/assets/6bc6c7df-2f6d-44dd-a57d-60172ef6366b" />
+
+***
 
 <p> <br> <img width="150" height="29" alt="CANDYs" src="https://github.com/user-attachments/assets/e40109f1-b981-46f8-a593-fd693cb1d58b" />
 <br>Candy is a silly festive sweet you can quickly eat for no benefit at all. There are two candy colors pink and light blue. </p>
