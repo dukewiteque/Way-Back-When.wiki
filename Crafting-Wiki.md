@@ -98,4 +98,16 @@
 </p>
 
 <p> <br> <b> Cactus Juice </b> is a special drink you can make from cactus flowers that grow on top of these prickly plants! </p>
-<img width="300" height="140" alt="CACTUS JUICE" src="https://github.com/user-attachments/assets/985b5ad5-fb8f-4784-8a1e-1a265c0bd869" />
+<img width="300" height="140" alt="CACTUS JUICE" src="https://github.com/user-attachments/assets/bbf64257-473f-4afb-b75c-3e7eb4554b5c" />
+
+***
+
+<p> <br> <b> Golden Food Variants </b> are now much more prominent. Here are all the golden foods: </p>
+<br><img width="400" height="235" alt="All New Golden Foods" src="https://github.com/user-attachments/assets/cb7b0fbb-5c01-4f83-8086-82ffaebf3a94" />
+<p> Crafting Recipes: </p>
+<br> Normal golden foods
+<br><img width="300" height="140" alt="Golden Foods1" src="https://github.com/user-attachments/assets/cb3c0706-a9c1-4888-be54-e6dbae9ffb1e" />
+<br> Golden enchantment book
+<br> <img width="300" height="140" alt="EMNCHANT GOLD" src="https://github.com/user-attachments/assets/3e8cd7a1-8a34-4bed-9d41-914aa81ff29a" />
+<br> Enchanted golden items (using an anvil)
+<img width="350" height="90" alt="Golden Foods2" src="https://github.com/user-attachments/assets/41851e51-d9f0-41f8-82a3-5abffbee9980" />
