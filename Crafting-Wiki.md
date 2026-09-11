@@ -22,7 +22,7 @@
 <br> <img width="300" height="140" alt="STRAWpie" src="https://github.com/user-attachments/assets/8b685d06-ab73-4b2f-9ee8-dee0391483d3" />
 
 <p> <br> <img width="130" height="36" alt="MANGOs" src="https://github.com/user-attachments/assets/7824e57a-82b5-4aee-9bde-092d19c5d5f1" />
-<br>Mangoes can drop from mango tree leaves that generate in jungles or be traded for with farmer villagers! They can be crafted into golden & enchanted golden variants</p>
+<br>Mangoes can drop from mango tree leaves that generate in jungles or be traded for with farmer villagers! They can be crafted into golden & enchanted golden variants.</p>
 
 <p> <br> <img width="120" height="41" alt="Pears" src="https://github.com/user-attachments/assets/ca8e086a-80d2-41a4-b8f4-bf5ab1f931e6" />
 <br>Pears grow on Callery trees. These special trees can only be obtained through the sniffer! They can be used to craft these two:</p>
@@ -56,3 +56,9 @@
 <br> <img width="300" height="140" alt="BRED CHES" src="https://github.com/user-attachments/assets/50d4a669-7a54-47fb-8136-1d575c0e6086" />
 <br> Cheese On Stick
 <br><img width="300" height="140" alt="CHESTICK" src="https://github.com/user-attachments/assets/6bc6c7df-2f6d-44dd-a57d-60172ef6366b" />
+
+<p> <br> <img width="150" height="29" alt="CANDYs" src="https://github.com/user-attachments/assets/e40109f1-b981-46f8-a593-fd693cb1d58b" />
+<br>Candy is a silly festive sweet you can quickly eat for no benefit at all. These are two candy colors pink and light blue. </p>
+<p> <br> Candy crafting 
+<br><img width="300" height="140" alt="CANDY2" src="https://github.com/user-attachments/assets/6ac142c1-83fb-4fe1-9a59-d4e609e514d5" />
+</p>
